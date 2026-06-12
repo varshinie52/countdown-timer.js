@@ -1,33 +1,29 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-}
-body{
-    background:#250057;
-
-}
-.input-box{
-    background:#fff;
-    width:90%;
-    max-width:500px;
-    border-radius:5px;
-    padding:10px 20px;
-    margin:300px auto;
+ body{
     display:flex;
+    justify-content:center;
     align-items:center;
+    height:100vh;
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
 
+.container{
+    text-align:center;
 }
-.input-box input{
-    width:100%;
-    padding:10px 0;
-    border:0;
-    outline:none;
-    font-size:24px;
-    color:#555;
+
+.timer{
+    display:flex;
+    gap:20px;
 }
-.input-box img {
-    width:30px;
-    cursor:pointer;
+
+.timer div{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+span{
+    font-size:40px;
+    font-weight:bold;
 }
